@@ -1,0 +1,5 @@
+DateTableTemplate_a1d67428-708e-486a-9717-debf6ad0f8fd =
+Calendar(Date(2015,1,1), Date(2015,1,1))
+
+LocalDateTable_33d29be8-a7ea-4c41-bfc5-42dbf2aad436 =
+Calendar(Date(Year(MIN('lstNotas'[Data_Correta])), 1, 1), Date(Year(MAX('lstNotas'[Data_Correta])), 12, 31))

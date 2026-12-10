@@ -1,0 +1,1225 @@
+# ************************************************************************************************
+# Warning: YAML source code for Canvas Apps should only be used to review changes made within Power Apps Studio and for minor edits (Preview).
+# Use the maker portal to create and edit your Power Apps.
+# 
+# The schema file for Canvas Apps is available at https://go.microsoft.com/fwlink/?linkid=2304907
+# 
+# For more information, visit https://go.microsoft.com/fwlink/?linkid=2292623
+# ************************************************************************************************
+Screens:
+  scrCadastro:
+    Properties:
+      Fill: =RGBA(245, 247, 251, 1)
+      LoadingSpinnerColor: =RGBA(56, 96, 178, 1)
+    Children:
+      - Container1_1:
+          Control: GroupContainer@1.5.0
+          Variant: ManualLayout
+          Properties:
+            DropShadow: =DropShadow.None
+            Fill: =RGBA(255, 255, 255, 1)
+            Height: =584
+            RadiusBottomLeft: =8
+            RadiusBottomRight: =8
+            RadiusTopLeft: =8
+            RadiusTopRight: =8
+            Width: =1318
+            X: =24
+            Y: =148
+          Children:
+            - Label2_13:
+                Control: Label@2.5.1
+                Properties:
+                  BorderColor: =RGBA(0, 18, 107, 1)
+                  Color: =RGBA(29, 43, 64, 1)
+                  Font: =Font.'Segoe UI'
+                  FontWeight: =FontWeight.Semibold
+                  Height: =22
+                  PaddingBottom: =0
+                  PaddingLeft: =0
+                  PaddingRight: =0
+                  PaddingTop: =0
+                  Size: =11
+                  Text: ="Matrícula do operador *"
+                  Width: =300
+                  X: =24
+                  Y: =266
+            - Label2_14:
+                Control: Label@2.5.1
+                Properties:
+                  BorderColor: =RGBA(0, 18, 107, 1)
+                  Color: =RGBA(29, 43, 64, 1)
+                  Font: =Font.'Segoe UI'
+                  FontWeight: =FontWeight.Semibold
+                  Height: =22
+                  PaddingBottom: =0
+                  PaddingLeft: =0
+                  PaddingRight: =0
+                  PaddingTop: =0
+                  Size: =11
+                  Text: ="Tipo de manutenção *"
+                  Width: =300
+                  X: =346
+                  Y: =266
+            - txtNota_4:
+                Control: Classic/TextInput@2.3.2
+                Properties:
+                  AccessibleLabel: ="Matrícula do operador *"
+                  BorderColor: =If((varTentouSalvar || !IsBlank(Trim(Self.Text))) && !((IsMatch(Trim(txtNota_4.Text), "[0-9]+", MatchOptions.Complete) && IfError(Value(Trim(txtNota_4.Text), "pt-BR"), 0) > 0)), RGBA(177, 47, 47, 1), RGBA(212, 221, 232, 1))
+                  BorderThickness: =1
+                  Color: =RGBA(29, 43, 64, 1)
+                  Default: =If(IsBlank(varRegistro), "", Text(varRegistro.Matrícula_Operador, "0", "pt-BR"))
+                  DisabledBorderColor: =RGBA(212, 221, 232, 1)
+                  DisabledColor: =RGBA(95, 110, 132, 1)
+                  DisabledFill: =RGBA(245, 247, 251, 1)
+                  DisplayMode: =If(varSalvando, DisplayMode.Disabled, DisplayMode.Edit)
+                  FocusedBorderColor: =RGBA(56, 96, 178, 1)
+                  FocusedBorderThickness: =2
+                  Font: =Font.'Segoe UI'
+                  Height: =42
+                  HintText: ="Somente números"
+                  HoverBorderColor: =RGBA(56, 96, 178, 1)
+                  HoverFill: =RGBA(255, 255, 255, 1)
+                  RadiusBottomLeft: =6
+                  RadiusBottomRight: =6
+                  RadiusTopLeft: =6
+                  RadiusTopRight: =6
+                  Size: =12
+                  Tooltip: ="Matrícula do operador"
+                  VirtualKeyboardMode: =VirtualKeyboardMode.Numeric
+                  Width: =300
+                  X: =24
+                  Y: =290
+            - drpProgCorretiva_1:
+                Control: Classic/DropDown@2.3.1
+                Properties:
+                  AccessibleLabel: ="Tipo de manutenção *"
+                  AllowEmptySelection: =true
+                  BorderColor: =If(varTentouSalvar && IsBlank(Self.Selected.Value), RGBA(177, 47, 47, 1), RGBA(212, 221, 232, 1))
+                  BorderThickness: =1
+                  ChevronBackground: =RGBA(255, 255, 255, 1)
+                  ChevronFill: =RGBA(95, 110, 132, 1)
+                  ChevronHoverBackground: =RGBA(236, 242, 251, 1)
+                  ChevronHoverFill: =RGBA(56, 96, 178, 1)
+                  Color: =RGBA(29, 43, 64, 1)
+                  Default: =If(IsBlank(varRegistro), Blank(), varRegistro.'Tipo de Manutenção')
+                  DisabledBorderColor: =RGBA(212, 221, 232, 1)
+                  DisabledColor: =RGBA(95, 110, 132, 1)
+                  DisabledFill: =RGBA(245, 247, 251, 1)
+                  DisplayMode: =If(varSalvando, DisplayMode.Disabled, DisplayMode.Edit)
+                  FocusedBorderColor: =RGBA(56, 96, 178, 1)
+                  FocusedBorderThickness: =2
+                  Font: =Font.'Segoe UI'
+                  Height: =42
+                  HoverBorderColor: =RGBA(56, 96, 178, 1)
+                  HoverColor: =RGBA(29, 43, 64, 1)
+                  HoverFill: =RGBA(255, 255, 255, 1)
+                  Items: =["Mecânica","Elétrica" , "Civil"]
+                  Items.Value: =Value
+                  PaddingLeft: =12
+                  PressedColor: =RGBA(255, 255, 255, 1)
+                  PressedFill: =RGBA(0, 18, 107, 1)
+                  SelectionColor: =RGBA(0, 0, 65, 1)
+                  SelectionFill: =RGBA(236, 242, 251, 1)
+                  Size: =12
+                  Tooltip: ="Tipo de manutenção"
+                  Width: =300
+                  X: =346
+                  Y: =290
+            - btn_tela_cadastro_1:
+                Control: Classic/Button@2.2.0
+                Properties:
+                  BorderColor: =RGBA(56, 96, 178, 1)
+                  BorderThickness: =1
+                  Color: =RGBA(255, 255, 255, 1)
+                  DisabledBorderColor: =RGBA(166, 166, 166, 1)
+                  DisabledColor: =RGBA(95, 110, 132, 1)
+                  DisabledFill: =RGBA(212, 221, 232, 1)
+                  DisplayMode: =If(varSalvando, DisplayMode.Disabled, DisplayMode.Edit)
+                  Fill: =RGBA(56, 96, 178, 1)
+                  FocusedBorderThickness: =2
+                  Font: =Font.'Segoe UI'
+                  Height: =44
+                  HoverBorderColor: =ColorFade(Self.BorderColor, 20%)
+                  HoverColor: =RGBA(255, 255, 255, 1)
+                  HoverFill: =ColorFade(Self.Fill, -12%)
+                  OnSelect: |
+                    =
+                    If(
+                        !varSalvando,
+                        Set(varTentouSalvar, true);
+                        If(
+                            IsBlank(Trim(txtNota_4.Text)),
+                            Notify(
+                                "Informe a matrícula do operador.",
+                                NotificationType.Warning
+                            );
+                            SetFocus(txtNota_4),
+
+                            !(
+                                IsMatch(
+                                    Trim(txtNota_1.Text),
+                                    "[0-9]{8,9}",
+                                    MatchOptions.Complete
+                                )
+                                && IfError(Value(Trim(txtNota_1.Text), "pt-BR"), 0) > 0
+                            ),
+                            Notify(
+                                "A nota deve conter 8 ou 9 dígitos, sem letras, pontos ou vírgulas.",
+                                NotificationType.Warning
+                            );
+                            SetFocus(txtNota_1),
+
+                            !(
+                                IsMatch(
+                                    Trim(txtCartao.Text),
+                                    "[0-9]{5}",
+                                    MatchOptions.Complete
+                                )
+                                && IfError(Value(Trim(txtCartao.Text), "pt-BR"), 0) > 0
+                            ),
+                            Notify(
+                                "O cartão deve conter exatamente 5 dígitos, sem letras, pontos ou vírgulas.",
+                                NotificationType.Warning
+                            );
+                            SetFocus(txtCartao),
+
+                            !(
+                                IsMatch(
+                                    Trim(txtForno.Text),
+                                    "[0-9]{3}",
+                                    MatchOptions.Complete
+                                )
+                                && With(
+                                    {
+                                        f: IfError(
+                                            Value(Trim(txtForno.Text), "pt-BR"),
+                                            0
+                                        )
+                                    },
+                                    (f >= 301 && f <= 330)
+                                        || (f >= 401 && f <= 430)
+                                )
+                            ),
+                            Notify(
+                                "Informe um forno de 301 a 330 ou de 401 a 430, somente com números inteiros.",
+                                NotificationType.Warning
+                            );
+                            SetFocus(txtForno),
+
+                            !(
+                                IsMatch(
+                                    Trim(txtNota_4.Text),
+                                    "[0-9]+",
+                                    MatchOptions.Complete
+                                )
+                                && IfError(Value(Trim(txtNota_4.Text), "pt-BR"), 0) > 0
+                            ),
+                            Notify(
+                                "A matrícula deve conter somente números inteiros.",
+                                NotificationType.Warning
+                            );
+                            SetFocus(txtNota_4),
+
+                            IsBlank(dpData.SelectedDate)
+                                || IsBlank(Trim(txt_desc.Text))
+                                || IsBlank(drpTurno.Selected.Value)
+                                || IsBlank(drpGrupo.Selected.Value)
+                                || IsBlank(drpTipoCartao.Selected.Value)
+                                || IsBlank(drpPrioridade.Selected.Value)
+                                || IsBlank(drpProgCorretiva.Selected.Value)
+                                || IsBlank(drpProgCorretiva_1.Selected.Value),
+                            Notify(
+                                "Preencha todos os campos obrigatórios.",
+                                NotificationType.Warning
+                            ),
+
+                            Set(varSalvando, true);
+
+                            IfError(
+                                With(
+                                    {
+                                        funcionario: LookUp(
+                                            BaseFuncionarios,
+                                            matricula_do_funcionario = Trim(txtNota_4.Text)
+                                        )
+                                    },
+                                    If(
+                                        IsBlank(funcionario.ID),
+                                        Notify(
+                                            "Matrícula do operador não encontrada.",
+                                            NotificationType.Warning
+                                        ),
+
+                                        With(
+                                            {
+                                                registroSalvo: Patch(
+                                                    lstNotas,
+                                                    Defaults(lstNotas),
+                                                    {
+                                                        Title: User().FullName,
+                                                        Data: dpData.SelectedDate,
+                                                        Nota: Value(Trim(txtNota_1.Text), "pt-BR"),
+                                                        'Nº do Cartão': Value(Trim(txtCartao.Text), "pt-BR"),
+                                                        Forno: Value(Trim(txtForno.Text), "pt-BR"),
+                                                        Matrícula_Operador: Value(Trim(txtNota_4.Text), "pt-BR"),
+                                                        'Nome do Operador': With(
+                                                            {
+                                                                nome: Trim(funcionario.denominacao_do_funcionario)
+                                                            },
+                                                            If(
+                                                                CountRows(Split(nome, " ")) = 1,
+                                                                nome,
+                                                                First(Split(nome, " ")).Value
+                                                                    & " "
+                                                                    & Last(Split(nome, " ")).Value
+                                                            )
+                                                        ),
+                                                        Turno: drpTurno.Selected.Value,
+                                                        'Grupo ': drpGrupo.Selected.Value,
+                                                        Descrição: TrimEnds(txt_desc.Text),
+                                                        Status: "Aguardando programação",
+                                                        'Tipo de Cartão': drpTipoCartao.Selected.Value,
+                                                        Prioridade: drpPrioridade.Selected.Value,
+                                                        'Programado/ Corretiva ': drpProgCorretiva.Selected.Value,
+                                                        'Tipo de Manutenção': drpProgCorretiva_1.Selected.Value
+                                                    }
+                                                )
+                                            },
+                                            If(
+                                                IsBlank(registroSalvo.ID),
+                                                Notify(
+                                                    "A gravação não foi confirmada. Confira a conexão e tente novamente.",
+                                                    NotificationType.Error
+                                                ),
+
+                                                Notify(
+                                                    "Registro salvo com sucesso.",
+                                                    NotificationType.Success
+                                                );
+
+                                                Set(varRegistro, Blank());
+                                                Set(varTentouSalvar, false);
+
+                                                Reset(dpData);
+                                                Reset(txtNota_1);
+                                                Reset(txtCartao);
+                                                Reset(txtForno);
+                                                Reset(txt_desc);
+                                                Reset(txtNota_4);
+                                                Reset(drpTurno);
+                                                Reset(drpGrupo);
+                                                Reset(drpTipoCartao);
+                                                Reset(drpPrioridade);
+                                                Reset(drpProgCorretiva);
+                                                Reset(drpProgCorretiva_1);
+
+                                                Navigate(
+                                                    scrConsulta,
+                                                    ScreenTransition.None
+                                                );
+
+                                                true
+                                            )
+                                        )
+                                    )
+                                ),
+                                Notify(
+                                    "Não foi possível salvar. O preenchimento foi mantido. "
+                                        & FirstError.Message,
+                                    NotificationType.Error
+                                )
+                            );
+
+                            Set(varSalvando, false)
+                        )
+                    )
+                  PressedBorderColor: =Self.Fill
+                  PressedColor: =RGBA(255, 255, 255, 1)
+                  PressedFill: =RGBA(0, 0, 65, 1)
+                  RadiusBottomLeft: =6
+                  RadiusBottomRight: =6
+                  RadiusTopLeft: =6
+                  RadiusTopRight: =6
+                  Size: =12
+                  Text: =If(varSalvando, "Salvando...", "Salvar nota")
+                  Width: =200
+                  X: =1090
+                  Y: =520
+            - btn_tela_conculta_1:
+                Control: Classic/Button@2.2.0
+                Properties:
+                  BorderColor: =RGBA(212, 221, 232, 1)
+                  BorderThickness: =1
+                  Color: =RGBA(56, 96, 178, 1)
+                  DisabledBorderColor: =RGBA(166, 166, 166, 1)
+                  DisabledColor: =RGBA(95, 110, 132, 1)
+                  DisabledFill: =RGBA(212, 221, 232, 1)
+                  DisplayMode: =If(varSalvando, DisplayMode.Disabled, DisplayMode.Edit)
+                  Fill: =RGBA(255, 255, 255, 1)
+                  FocusedBorderThickness: =2
+                  Font: =Font.'Segoe UI'
+                  Height: =44
+                  HoverBorderColor: =ColorFade(Self.BorderColor, 20%)
+                  HoverColor: =RGBA(0, 0, 65, 1)
+                  HoverFill: =RGBA(236, 242, 251, 1)
+                  OnSelect: |-
+                    =If(
+                        !varSalvando,
+                        Set(varRegistro, Blank());
+                        Set(varTentouSalvar, false);
+                        Reset(dpData);
+                        Reset(txtNota_1);
+                        Reset(txtCartao);
+                        Reset(txtForno);
+                        Reset(txt_desc);
+                        Reset(txtNota_4);
+                        Reset(drpTurno);
+                        Reset(drpGrupo);
+                        Reset(drpTipoCartao);
+                        Reset(drpPrioridade);
+                        Reset(drpProgCorretiva);
+                        Reset(drpProgCorretiva_1);
+                        Navigate(scrCadastro, ScreenTransition.None)
+                    )
+                  PressedBorderColor: =Self.Fill
+                  PressedColor: =RGBA(0, 0, 65, 1)
+                  PressedFill: =RGBA(236, 242, 251, 1)
+                  RadiusBottomLeft: =6
+                  RadiusBottomRight: =6
+                  RadiusTopLeft: =6
+                  RadiusTopRight: =6
+                  Size: =12
+                  Text: ="Limpar Campos"
+                  Width: =150
+                  X: =924
+                  Y: =520
+            - txtNota_1:
+                Control: Classic/TextInput@2.3.2
+                Properties:
+                  AccessibleLabel: ="Nota *"
+                  BorderColor: =If((varTentouSalvar || !IsBlank(Trim(Self.Text))) && !((IsMatch(Trim(txtNota_1.Text), "[0-9]{8,9}", MatchOptions.Complete) && IfError(Value(Trim(txtNota_1.Text), "pt-BR"), 0) > 0)), RGBA(177, 47, 47, 1), RGBA(212, 221, 232, 1))
+                  BorderThickness: =1
+                  Color: =RGBA(29, 43, 64, 1)
+                  Default: =If(IsBlank(varRegistro), "", Text(varRegistro.Nota, "00000000", "pt-BR"))
+                  DisabledBorderColor: =RGBA(212, 221, 232, 1)
+                  DisabledColor: =RGBA(95, 110, 132, 1)
+                  DisabledFill: =RGBA(245, 247, 251, 1)
+                  DisplayMode: =If(varSalvando, DisplayMode.Disabled, DisplayMode.Edit)
+                  FocusedBorderColor: =RGBA(56, 96, 178, 1)
+                  FocusedBorderThickness: =2
+                  Font: =Font.'Segoe UI'
+                  Height: =42
+                  HintText: ="Número da nota"
+                  HoverBorderColor: =RGBA(56, 96, 178, 1)
+                  HoverFill: =RGBA(255, 255, 255, 1)
+                  RadiusBottomLeft: =6
+                  RadiusBottomRight: =6
+                  RadiusTopLeft: =6
+                  RadiusTopRight: =6
+                  Size: =12
+                  Tooltip: ="Nota"
+                  VirtualKeyboardMode: =VirtualKeyboardMode.Numeric
+                  Width: =300
+                  X: =24
+                  Y: =72
+            - Label2_1:
+                Control: Label@2.5.1
+                Properties:
+                  BorderColor: =RGBA(0, 18, 107, 1)
+                  Color: =RGBA(29, 43, 64, 1)
+                  Font: =Font.'Segoe UI'
+                  FontWeight: =FontWeight.Semibold
+                  Height: =22
+                  PaddingBottom: =0
+                  PaddingLeft: =0
+                  PaddingRight: =0
+                  PaddingTop: =0
+                  Size: =11
+                  Text: ="Nota *"
+                  Width: =300
+                  X: =24
+                  Y: =48
+            - txtCartao:
+                Control: Classic/TextInput@2.3.2
+                Properties:
+                  AccessibleLabel: ="Nº do cartão *"
+                  BorderColor: =If((varTentouSalvar || !IsBlank(Trim(Self.Text))) && !((IsMatch(Trim(txtCartao.Text), "[0-9]{5}", MatchOptions.Complete) && IfError(Value(Trim(txtCartao.Text), "pt-BR"), 0) > 0)), RGBA(177, 47, 47, 1), RGBA(212, 221, 232, 1))
+                  BorderThickness: =1
+                  Color: =RGBA(29, 43, 64, 1)
+                  Default: =If(IsBlank(varRegistro), "", Text(varRegistro.'Nº do Cartão', "00000", "pt-BR"))
+                  DisabledBorderColor: =RGBA(212, 221, 232, 1)
+                  DisabledColor: =RGBA(95, 110, 132, 1)
+                  DisabledFill: =RGBA(245, 247, 251, 1)
+                  DisplayMode: =If(varSalvando, DisplayMode.Disabled, DisplayMode.Edit)
+                  FocusedBorderColor: =RGBA(56, 96, 178, 1)
+                  FocusedBorderThickness: =2
+                  Font: =Font.'Segoe UI'
+                  Height: =42
+                  HintText: ="Número do cartão"
+                  HoverBorderColor: =RGBA(56, 96, 178, 1)
+                  HoverFill: =RGBA(255, 255, 255, 1)
+                  RadiusBottomLeft: =6
+                  RadiusBottomRight: =6
+                  RadiusTopLeft: =6
+                  RadiusTopRight: =6
+                  Size: =12
+                  Tooltip: ="Nº do cartão"
+                  VirtualKeyboardMode: =VirtualKeyboardMode.Numeric
+                  Width: =300
+                  X: =346
+                  Y: =72
+            - Label3_2:
+                Control: Label@2.5.1
+                Properties:
+                  BorderColor: =RGBA(0, 18, 107, 1)
+                  Color: =RGBA(29, 43, 64, 1)
+                  Font: =Font.'Segoe UI'
+                  FontWeight: =FontWeight.Semibold
+                  Height: =22
+                  PaddingBottom: =0
+                  PaddingLeft: =0
+                  PaddingRight: =0
+                  PaddingTop: =0
+                  Size: =11
+                  Text: ="Nº do cartão *"
+                  Width: =300
+                  X: =346
+                  Y: =48
+            - txtForno:
+                Control: Classic/TextInput@2.3.2
+                Properties:
+                  AccessibleLabel: ="Forno *"
+                  BorderColor: |-
+                    =If((varTentouSalvar || !IsBlank(Trim(Self.Text))) && !((IsMatch(Trim(txtForno.Text), "[0-9]{3}", MatchOptions.Complete) && With({f: IfError(Value(Trim(txtForno.Text), "pt-BR"), 0)}, (f >= 301 && f <= 330) || (f >= 401 && f <= 430)))), RGBA(177, 47, 47, 1), RGBA(212, 221, 232, 1))
+                  BorderThickness: =1
+                  Color: =RGBA(29, 43, 64, 1)
+                  Default: =If(IsBlank(varRegistro), "", Text(varRegistro.Forno, "0", "pt-BR"))
+                  DisabledBorderColor: =RGBA(212, 221, 232, 1)
+                  DisabledColor: =RGBA(95, 110, 132, 1)
+                  DisabledFill: =RGBA(245, 247, 251, 1)
+                  DisplayMode: =If(varSalvando, DisplayMode.Disabled, DisplayMode.Edit)
+                  FocusedBorderColor: =RGBA(56, 96, 178, 1)
+                  FocusedBorderThickness: =2
+                  Font: =Font.'Segoe UI'
+                  Height: =42
+                  HintText: ="Número do forno"
+                  HoverBorderColor: =RGBA(56, 96, 178, 1)
+                  HoverFill: =RGBA(255, 255, 255, 1)
+                  OnChange: |-
+                    =Reset(drpGrupo);
+                    If(!IsBlank(Trim(Self.Text)) && !((IsMatch(Trim(txtForno.Text), "[0-9]{3}", MatchOptions.Complete) && With({f: IfError(Value(Trim(txtForno.Text), "pt-BR"), 0)}, (f >= 301 && f <= 330) || (f >= 401 && f <= 430)))), Notify("Informe um forno de 301 a 330 ou de 401 a 430, usando apenas números inteiros.", NotificationType.Warning))
+                  RadiusBottomLeft: =6
+                  RadiusBottomRight: =6
+                  RadiusTopLeft: =6
+                  RadiusTopRight: =6
+                  Size: =12
+                  Tooltip: ="Forno"
+                  VirtualKeyboardMode: =VirtualKeyboardMode.Numeric
+                  Width: =300
+                  X: =668
+                  Y: =72
+            - Label2_12:
+                Control: Label@2.5.1
+                Properties:
+                  BorderColor: =RGBA(0, 18, 107, 1)
+                  Color: =RGBA(29, 43, 64, 1)
+                  Font: =Font.'Segoe UI'
+                  FontWeight: =FontWeight.Semibold
+                  Height: =22
+                  PaddingBottom: =0
+                  PaddingLeft: =0
+                  PaddingRight: =0
+                  PaddingTop: =0
+                  Size: =11
+                  Text: ="Forno *"
+                  Width: =300
+                  X: =668
+                  Y: =48
+            - drpGrupo:
+                Control: Classic/DropDown@2.3.1
+                Properties:
+                  AccessibleLabel: ="Grupo · automático"
+                  AllowEmptySelection: =true
+                  BorderColor: =RGBA(212, 221, 232, 1)
+                  BorderThickness: =1
+                  ChevronBackground: =RGBA(255, 255, 255, 1)
+                  ChevronFill: =RGBA(95, 110, 132, 1)
+                  ChevronHoverBackground: =RGBA(236, 242, 251, 1)
+                  ChevronHoverFill: =RGBA(56, 96, 178, 1)
+                  Color: =RGBA(29, 43, 64, 1)
+                  Default: |-
+                    =If(
+                        IsBlank(txtForno.Text),
+                        "",
+                        With(
+                            {
+                                varForno: IfError(Value(Trim(txtForno.Text), "pt-BR"), 0)
+                            },
+                            With(
+                                {
+                                    varBase:
+                                        Switch(
+                                            true,
+                                            varForno >= 301 && varForno <= 330, varForno - 300,
+                                            varForno >= 401 && varForno <= 430, varForno - 400,
+                                            Blank()
+                                        )
+                                },
+                                If(
+                                    IsBlank(varBase),
+                                    "",
+                                    With(
+                                        {
+                                            varGrupoIndex:
+                                                Min(
+                                                    Int((varBase - 1) / 9),
+                                                    7
+                                                )
+                                        },
+                                        Switch(
+                                            true,
+                                            varGrupoIndex <= 1, "A",
+                                            varGrupoIndex <= 3, "B",
+                                            varGrupoIndex <= 5, "C",
+                                            varGrupoIndex <= 7, "D"
+                                        ) &
+                                        If(
+                                            Mod(varGrupoIndex, 2) = 0,
+                                            "1",
+                                            "2"
+                                        )
+                                    )
+                                )
+                            )
+                        )
+                    )
+                  DisabledBorderColor: =RGBA(212, 221, 232, 1)
+                  DisabledColor: =RGBA(95, 110, 132, 1)
+                  DisabledFill: =RGBA(245, 247, 251, 1)
+                  DisplayMode: =DisplayMode.Disabled
+                  FocusedBorderColor: =RGBA(56, 96, 178, 1)
+                  FocusedBorderThickness: =2
+                  Font: =Font.'Segoe UI'
+                  Height: =42
+                  HoverBorderColor: =RGBA(56, 96, 178, 1)
+                  HoverColor: =RGBA(29, 43, 64, 1)
+                  HoverFill: =RGBA(255, 255, 255, 1)
+                  Items: =["A1","A2","B1","B2","C1","C2","D1","D2"]
+                  Items.Value: =Value
+                  PaddingLeft: =12
+                  PressedColor: =RGBA(255, 255, 255, 1)
+                  PressedFill: =RGBA(0, 18, 107, 1)
+                  SelectionColor: =RGBA(0, 0, 65, 1)
+                  SelectionFill: =RGBA(236, 242, 251, 1)
+                  Size: =12
+                  Tooltip: ="Grupo · automático"
+                  Visible: =false
+                  Width: =300
+                  X: =990
+                  Y: =72
+            - Label2_5:
+                Control: Label@2.5.1
+                Properties:
+                  BorderColor: =RGBA(0, 18, 107, 1)
+                  Color: =RGBA(29, 43, 64, 1)
+                  Font: =Font.'Segoe UI'
+                  FontWeight: =FontWeight.Semibold
+                  Height: =22
+                  PaddingBottom: =0
+                  PaddingLeft: =0
+                  PaddingRight: =0
+                  PaddingTop: =0
+                  Size: =11
+                  Text: ="Grupo · automático"
+                  Visible: =false
+                  Width: =300
+                  X: =990
+                  Y: =48
+            - dpData:
+                Control: Classic/DatePicker@2.6.0
+                Properties:
+                  AccessibleLabel: ="Data *"
+                  BorderColor: =If(varTentouSalvar && IsBlank(Self.SelectedDate), RGBA(177, 47, 47, 1), RGBA(212, 221, 232, 1))
+                  BorderThickness: =1
+                  Color: =RGBA(29, 43, 64, 1)
+                  DefaultDate: |-
+                    =If(
+                        IsBlank(varRegistro),
+                        Today(),
+                        varRegistro.Data
+                    )
+                  DisabledBorderColor: =RGBA(212, 221, 232, 1)
+                  DisabledColor: =RGBA(95, 110, 132, 1)
+                  DisabledFill: =RGBA(245, 247, 251, 1)
+                  DisplayMode: =If(varSalvando, DisplayMode.Disabled, DisplayMode.Edit)
+                  FocusedBorderColor: =RGBA(56, 96, 178, 1)
+                  FocusedBorderThickness: =2
+                  Font: =Font.'Segoe UI'
+                  Format: ="dd/mm/yyyy"
+                  Height: =42
+                  IconBackground: =RGBA(56, 96, 178, 1)
+                  IconFill: =RGBA(255, 255, 255, 1)
+                  InputTextPlaceholder: ="dd/mm/aaaa"
+                  Language: ="pt-BR"
+                  Size: =12
+                  StartOfWeek: =StartOfWeek.Monday
+                  Tooltip: ="Data"
+                  Width: =300
+                  X: =24
+                  Y: =208
+            - Label3:
+                Control: Label@2.5.1
+                Properties:
+                  BorderColor: =RGBA(0, 18, 107, 1)
+                  Color: =RGBA(29, 43, 64, 1)
+                  Font: =Font.'Segoe UI'
+                  FontWeight: =FontWeight.Semibold
+                  Height: =22
+                  PaddingBottom: =0
+                  PaddingLeft: =0
+                  PaddingRight: =0
+                  PaddingTop: =0
+                  Size: =11
+                  Text: ="Data *"
+                  Width: =300
+                  X: =24
+                  Y: =184
+            - drpTurno:
+                Control: Classic/DropDown@2.3.1
+                Properties:
+                  AccessibleLabel: ="Turno *"
+                  AllowEmptySelection: =true
+                  BorderColor: =If(varTentouSalvar && IsBlank(Self.Selected.Value), RGBA(177, 47, 47, 1), RGBA(212, 221, 232, 1))
+                  BorderThickness: =1
+                  ChevronBackground: =RGBA(255, 255, 255, 1)
+                  ChevronFill: =RGBA(95, 110, 132, 1)
+                  ChevronHoverBackground: =RGBA(236, 242, 251, 1)
+                  ChevronHoverFill: =RGBA(56, 96, 178, 1)
+                  Color: =RGBA(29, 43, 64, 1)
+                  Default: =If(IsBlank(varRegistro), Blank(), varRegistro.Turno)
+                  DisabledBorderColor: =RGBA(212, 221, 232, 1)
+                  DisabledColor: =RGBA(95, 110, 132, 1)
+                  DisabledFill: =RGBA(245, 247, 251, 1)
+                  DisplayMode: =If(varSalvando, DisplayMode.Disabled, DisplayMode.Edit)
+                  FocusedBorderColor: =RGBA(56, 96, 178, 1)
+                  FocusedBorderThickness: =2
+                  Font: =Font.'Segoe UI'
+                  Height: =42
+                  HoverBorderColor: =RGBA(56, 96, 178, 1)
+                  HoverColor: =RGBA(29, 43, 64, 1)
+                  HoverFill: =RGBA(255, 255, 255, 1)
+                  Items: =["Turno 1","Turno 2","Turno 3"]
+                  Items.Value: =Value
+                  PaddingLeft: =12
+                  PressedColor: =RGBA(255, 255, 255, 1)
+                  PressedFill: =RGBA(0, 18, 107, 1)
+                  SelectionColor: =RGBA(0, 0, 65, 1)
+                  SelectionFill: =RGBA(236, 242, 251, 1)
+                  Size: =12
+                  Tooltip: ="Turno"
+                  Width: =300
+                  X: =346
+                  Y: =208
+            - Label2_2:
+                Control: Label@2.5.1
+                Properties:
+                  BorderColor: =RGBA(0, 18, 107, 1)
+                  Color: =RGBA(29, 43, 64, 1)
+                  Font: =Font.'Segoe UI'
+                  FontWeight: =FontWeight.Semibold
+                  Height: =22
+                  PaddingBottom: =0
+                  PaddingLeft: =0
+                  PaddingRight: =0
+                  PaddingTop: =0
+                  Size: =11
+                  Text: ="Turno *"
+                  Width: =300
+                  X: =346
+                  Y: =184
+            - drpTipoCartao:
+                Control: Classic/DropDown@2.3.1
+                Properties:
+                  AccessibleLabel: ="Tipo de cartão *"
+                  AllowEmptySelection: =true
+                  BorderColor: =If(varTentouSalvar && IsBlank(Self.Selected.Value), RGBA(177, 47, 47, 1), RGBA(212, 221, 232, 1))
+                  BorderThickness: =1
+                  ChevronBackground: =RGBA(255, 255, 255, 1)
+                  ChevronFill: =RGBA(95, 110, 132, 1)
+                  ChevronHoverBackground: =RGBA(236, 242, 251, 1)
+                  ChevronHoverFill: =RGBA(56, 96, 178, 1)
+                  Color: =RGBA(29, 43, 64, 1)
+                  Default: =If(IsBlank(varRegistro), Blank(), varRegistro.'Tipo de Cartão')
+                  DisabledBorderColor: =RGBA(212, 221, 232, 1)
+                  DisabledColor: =RGBA(95, 110, 132, 1)
+                  DisabledFill: =RGBA(245, 247, 251, 1)
+                  DisplayMode: =If(varSalvando, DisplayMode.Disabled, DisplayMode.Edit)
+                  FocusedBorderColor: =RGBA(56, 96, 178, 1)
+                  FocusedBorderThickness: =2
+                  Font: =Font.'Segoe UI'
+                  Height: =42
+                  HoverBorderColor: =RGBA(56, 96, 178, 1)
+                  HoverColor: =RGBA(29, 43, 64, 1)
+                  HoverFill: =RGBA(255, 255, 255, 1)
+                  Items: =["Azul","Vermelho"]
+                  Items.Value: =Value
+                  PaddingLeft: =12
+                  PressedColor: =RGBA(255, 255, 255, 1)
+                  PressedFill: =RGBA(0, 18, 107, 1)
+                  SelectionColor: =RGBA(0, 0, 65, 1)
+                  SelectionFill: =RGBA(236, 242, 251, 1)
+                  Size: =12
+                  Tooltip: ="Tipo de cartão"
+                  Width: =300
+                  X: =668
+                  Y: =208
+            - Label2_11:
+                Control: Label@2.5.1
+                Properties:
+                  BorderColor: =RGBA(0, 18, 107, 1)
+                  Color: =RGBA(29, 43, 64, 1)
+                  Font: =Font.'Segoe UI'
+                  FontWeight: =FontWeight.Semibold
+                  Height: =22
+                  PaddingBottom: =0
+                  PaddingLeft: =0
+                  PaddingRight: =0
+                  PaddingTop: =0
+                  Size: =11
+                  Text: ="Tipo de cartão *"
+                  Width: =300
+                  X: =668
+                  Y: =184
+            - drpPrioridade:
+                Control: Classic/DropDown@2.3.1
+                Properties:
+                  AccessibleLabel: ="Prioridade *"
+                  AllowEmptySelection: =true
+                  BorderColor: =If(varTentouSalvar && IsBlank(Self.Selected.Value), RGBA(177, 47, 47, 1), RGBA(212, 221, 232, 1))
+                  BorderThickness: =1
+                  ChevronBackground: =RGBA(255, 255, 255, 1)
+                  ChevronFill: =RGBA(95, 110, 132, 1)
+                  ChevronHoverBackground: =RGBA(236, 242, 251, 1)
+                  ChevronHoverFill: =RGBA(56, 96, 178, 1)
+                  Color: =RGBA(29, 43, 64, 1)
+                  Default: |-
+                    =If(
+                        IsBlank(varRegistro),
+                        "Baixa",
+                        varRegistro.Prioridade
+                    )
+                  DisabledBorderColor: =RGBA(212, 221, 232, 1)
+                  DisabledColor: =RGBA(95, 110, 132, 1)
+                  DisabledFill: =RGBA(245, 247, 251, 1)
+                  DisplayMode: =If(varSalvando, DisplayMode.Disabled, DisplayMode.Edit)
+                  FocusedBorderColor: =RGBA(56, 96, 178, 1)
+                  FocusedBorderThickness: =2
+                  Font: =Font.'Segoe UI'
+                  Height: =42
+                  HoverBorderColor: =RGBA(56, 96, 178, 1)
+                  HoverColor: =RGBA(29, 43, 64, 1)
+                  HoverFill: =RGBA(255, 255, 255, 1)
+                  Items: =["Alta","Baixa"]
+                  Items.Value: =Value
+                  PaddingLeft: =12
+                  PressedColor: =RGBA(255, 255, 255, 1)
+                  PressedFill: =RGBA(0, 18, 107, 1)
+                  SelectionColor: =RGBA(0, 0, 65, 1)
+                  SelectionFill: =RGBA(236, 242, 251, 1)
+                  Size: =12
+                  Tooltip: ="Prioridade"
+                  Width: =300
+                  X: =990
+                  Y: =208
+            - Label2_9:
+                Control: Label@2.5.1
+                Properties:
+                  BorderColor: =RGBA(0, 18, 107, 1)
+                  Color: =RGBA(29, 43, 64, 1)
+                  Font: =Font.'Segoe UI'
+                  FontWeight: =FontWeight.Semibold
+                  Height: =22
+                  PaddingBottom: =0
+                  PaddingLeft: =0
+                  PaddingRight: =0
+                  PaddingTop: =0
+                  Size: =11
+                  Text: ="Prioridade *"
+                  Width: =300
+                  X: =990
+                  Y: =184
+            - drpProgCorretiva:
+                Control: Classic/DropDown@2.3.1
+                Properties:
+                  AccessibleLabel: ="Programado / corretiva *"
+                  AllowEmptySelection: =true
+                  BorderColor: =If(varTentouSalvar && IsBlank(Self.Selected.Value), RGBA(177, 47, 47, 1), RGBA(212, 221, 232, 1))
+                  BorderThickness: =1
+                  ChevronBackground: =RGBA(255, 255, 255, 1)
+                  ChevronFill: =RGBA(95, 110, 132, 1)
+                  ChevronHoverBackground: =RGBA(236, 242, 251, 1)
+                  ChevronHoverFill: =RGBA(56, 96, 178, 1)
+                  Color: =RGBA(29, 43, 64, 1)
+                  Default: |-
+                    =If(
+                        IsBlank(varRegistro),
+                        Blank(),
+                        varRegistro.'Programado/ Corretiva '
+                    )
+                  DisabledBorderColor: =RGBA(212, 221, 232, 1)
+                  DisabledColor: =RGBA(95, 110, 132, 1)
+                  DisabledFill: =RGBA(245, 247, 251, 1)
+                  DisplayMode: =If(varSalvando, DisplayMode.Disabled, DisplayMode.Edit)
+                  FocusedBorderColor: =RGBA(56, 96, 178, 1)
+                  FocusedBorderThickness: =2
+                  Font: =Font.'Segoe UI'
+                  Height: =42
+                  HoverBorderColor: =RGBA(56, 96, 178, 1)
+                  HoverColor: =RGBA(29, 43, 64, 1)
+                  HoverFill: =RGBA(255, 255, 255, 1)
+                  Items: =["Programado","Corretiva" , "Operação"]
+                  Items.Value: =Value
+                  PaddingLeft: =12
+                  PressedColor: =RGBA(255, 255, 255, 1)
+                  PressedFill: =RGBA(0, 18, 107, 1)
+                  SelectionColor: =RGBA(0, 0, 65, 1)
+                  SelectionFill: =RGBA(236, 242, 251, 1)
+                  Size: =12
+                  Tooltip: ="Programado / corretiva"
+                  Width: =300
+                  X: =668
+                  Y: =290
+            - Label2_10:
+                Control: Label@2.5.1
+                Properties:
+                  BorderColor: =RGBA(0, 18, 107, 1)
+                  Color: =RGBA(29, 43, 64, 1)
+                  Font: =Font.'Segoe UI'
+                  FontWeight: =FontWeight.Semibold
+                  Height: =22
+                  PaddingBottom: =0
+                  PaddingLeft: =0
+                  PaddingRight: =0
+                  PaddingTop: =0
+                  Size: =11
+                  Text: ="Programado / corretiva *"
+                  Width: =300
+                  X: =668
+                  Y: =266
+            - txt_desc:
+                Control: Classic/TextInput@2.3.2
+                Properties:
+                  AccessibleLabel: ="Descrição da nota, obrigatória"
+                  BorderColor: =If(varTentouSalvar && IsBlank(Trim(Self.Text)), RGBA(177, 47, 47, 1), RGBA(212, 221, 232, 1))
+                  BorderThickness: =1
+                  Color: =RGBA(29, 43, 64, 1)
+                  Default: =If(IsBlank(varRegistro), "", PlainText(varRegistro.Descrição))
+                  DisabledBorderColor: =RGBA(212, 221, 232, 1)
+                  DisabledColor: =RGBA(95, 110, 132, 1)
+                  DisabledFill: =RGBA(245, 247, 251, 1)
+                  DisplayMode: =If(varSalvando, DisplayMode.Disabled, DisplayMode.Edit)
+                  FocusedBorderColor: =RGBA(56, 96, 178, 1)
+                  FocusedBorderThickness: =2
+                  Font: =Font.'Segoe UI'
+                  Height: =104
+                  HintText: ="Descreva o problema, o local e os detalhes necessários para a manutenção."
+                  HoverBorderColor: =RGBA(56, 96, 178, 1)
+                  HoverFill: =RGBA(255, 255, 255, 1)
+                  Mode: =TextMode.MultiLine
+                  PaddingTop: =10
+                  RadiusBottomLeft: =6
+                  RadiusBottomRight: =6
+                  RadiusTopLeft: =6
+                  RadiusTopRight: =6
+                  Size: =12
+                  Tooltip: ="Informe os detalhes da ocorrência"
+                  Width: =944
+                  X: =24
+                  Y: =390
+            - Label2_4:
+                Control: Label@2.5.1
+                Properties:
+                  BorderColor: =RGBA(0, 18, 107, 1)
+                  Color: =RGBA(29, 43, 64, 1)
+                  Font: =Font.'Segoe UI'
+                  FontWeight: =FontWeight.Semibold
+                  Height: =22
+                  PaddingBottom: =0
+                  PaddingLeft: =0
+                  PaddingRight: =0
+                  PaddingTop: =0
+                  Size: =11
+                  Text: ="Descrição da nota *"
+                  Width: =944
+                  X: =24
+                  Y: =366
+            - lblStatusInicialTitulo:
+                Control: Label@2.5.1
+                Properties:
+                  BorderColor: =RGBA(0, 18, 107, 1)
+                  Color: =RGBA(29, 43, 64, 1)
+                  Font: =Font.'Segoe UI'
+                  FontWeight: =FontWeight.Semibold
+                  Height: =22
+                  PaddingBottom: =0
+                  PaddingLeft: =0
+                  PaddingRight: =0
+                  PaddingTop: =0
+                  Size: =11
+                  Text: ="Status inicial"
+                  Width: =300
+                  X: =990
+                  Y: =266
+            - lblStatusInicial:
+                Control: Label@2.5.1
+                Properties:
+                  BorderColor: =RGBA(0, 18, 107, 1)
+                  Color: =RGBA(56, 96, 178, 1)
+                  Fill: =RGBA(236, 242, 251, 1)
+                  Font: =Font.'Segoe UI'
+                  FontWeight: =FontWeight.Semibold
+                  Height: =42
+                  PaddingBottom: =0
+                  PaddingLeft: =12
+                  PaddingRight: =0
+                  PaddingTop: =0
+                  Size: =12
+                  Text: ="Aguardando programação"
+                  Width: =300
+                  X: =990
+                  Y: =290
+            - lblCadastroAjuda:
+                Control: Label@2.5.1
+                Properties:
+                  BorderColor: =RGBA(0, 18, 107, 1)
+                  Color: =RGBA(95, 110, 132, 1)
+                  Font: =Font.'Segoe UI'
+                  Height: =104
+                  PaddingBottom: =0
+                  PaddingLeft: =0
+                  PaddingRight: =0
+                  PaddingTop: =0
+                  Size: =12
+                  Text: ="O grupo é preenchido pelo forno. A programação é definida na edição da nota."
+                  Width: =300
+                  X: =990
+                  Y: =390
+            - lblAjuda_txtNota_1:
+                Control: Label@2.5.1
+                Properties:
+                  BorderColor: =RGBA(0, 18, 107, 1)
+                  Color: =If((varTentouSalvar || !IsBlank(Trim(txtNota_1.Text))) && !((IsMatch(Trim(txtNota_1.Text), "[0-9]{8,9}", MatchOptions.Complete) && IfError(Value(Trim(txtNota_1.Text), "pt-BR"), 0) > 0)), RGBA(177, 47, 47, 1), RGBA(95, 110, 132, 1))
+                  Font: =Font.'Segoe UI'
+                  Height: =22
+                  PaddingBottom: =0
+                  PaddingLeft: =0
+                  PaddingRight: =0
+                  PaddingTop: =0
+                  Size: =10
+                  Text: ="8 ou 9 dígitos, sem pontos"
+                  Width: =300
+                  X: =24
+                  Y: =116
+            - lblAjuda_txtCartao:
+                Control: Label@2.5.1
+                Properties:
+                  BorderColor: =RGBA(0, 18, 107, 1)
+                  Color: =If((varTentouSalvar || !IsBlank(Trim(txtCartao.Text))) && !((IsMatch(Trim(txtCartao.Text), "[0-9]{5}", MatchOptions.Complete) && IfError(Value(Trim(txtCartao.Text), "pt-BR"), 0) > 0)), RGBA(177, 47, 47, 1), RGBA(95, 110, 132, 1))
+                  Font: =Font.'Segoe UI'
+                  Height: =22
+                  PaddingBottom: =0
+                  PaddingLeft: =0
+                  PaddingRight: =0
+                  PaddingTop: =0
+                  Size: =10
+                  Text: ="5 dígitos, sem pontos"
+                  Width: =300
+                  X: =346
+                  Y: =116
+            - lblAjuda_txtForno:
+                Control: Label@2.5.1
+                Properties:
+                  BorderColor: =RGBA(0, 18, 107, 1)
+                  Color: |-
+                    =If((varTentouSalvar || !IsBlank(Trim(txtForno.Text))) && !((IsMatch(Trim(txtForno.Text), "[0-9]{3}", MatchOptions.Complete) && With({f: IfError(Value(Trim(txtForno.Text), "pt-BR"), 0)}, (f >= 301 && f <= 330) || (f >= 401 && f <= 430)))), RGBA(177, 47, 47, 1), RGBA(95, 110, 132, 1))
+                  Font: =Font.'Segoe UI'
+                  Height: =22
+                  PaddingBottom: =0
+                  PaddingLeft: =0
+                  PaddingRight: =0
+                  PaddingTop: =0
+                  Size: =10
+                  Text: ="301–330 ou 401–430"
+                  Width: =300
+                  X: =668
+                  Y: =116
+      - HeaderContainer1_1:
+          Control: GroupContainer@1.5.0
+          Variant: AutoLayout
+          Properties:
+            DropShadow: =DropShadow.None
+            Fill: =RGBA(255, 255, 255, 1)
+            Height: =76
+            LayoutAlignItems: =LayoutAlignItems.Center
+            LayoutDirection: =LayoutDirection.Horizontal
+            PaddingBottom: =8
+            PaddingLeft: =20
+            PaddingRight: =20
+            PaddingTop: =8
+            RadiusBottomLeft: =8
+            RadiusBottomRight: =8
+            RadiusTopLeft: =8
+            RadiusTopRight: =8
+            Width: =1318
+            X: =24
+            Y: =20
+          Children:
+            - Container2_1:
+                Control: GroupContainer@1.5.0
+                Variant: ManualLayout
+                Properties:
+                  DropShadow: =DropShadow.None
+                  Fill: =RGBA(255, 255, 255, 1)
+                  LayoutMinHeight: =16
+                  LayoutMinWidth: =16
+                  RadiusBottomLeft: =8
+                  RadiusBottomRight: =8
+                  RadiusTopLeft: =8
+                  RadiusTopRight: =8
+                Children:
+                  - Text1_1:
+                      Control: ModernText@1.0.0
+                      Properties:
+                        AccessibleLabel: ="Título da tela"
+                        Color: =RGBA(0, 0, 65, 1)
+                        FontWeight: =FontWeight.Semibold
+                        Height: =44
+                        PaddingBottom: =0
+                        PaddingLeft: =0
+                        PaddingRight: =0
+                        PaddingTop: =0
+                        Size: =26
+                        Text: ="Nova nota de manutenção"
+                        Width: =920
+                        X: =148
+                        Y: =8
+                  - Image1_1:
+                      Control: Image@2.2.3
+                      Properties:
+                        AccessibleLabel: ="Logo"
+                        BorderColor: =RGBA(0, 0, 0, 0)
+                        BorderStyle: =BorderStyle.None
+                        BorderThickness: =2
+                        DisabledBorderColor: =RGBA(0, 0, 0, 0)
+                        DisabledFill: =RGBA(0, 0, 0, 0)
+                        FocusedBorderThickness: =4
+                        Height: =48
+                        HoverBorderColor: =RGBA(0, 0, 0, 0)
+                        HoverFill: =RGBA(0, 0, 0, 0)
+                        Image: =MARCA_PREF_RGB
+                        PressedBorderColor: =RGBA(0, 0, 0, 0)
+                        PressedFill: =RGBA(0, 0, 0, 0)
+                        Width: =114
+                        Y: =4
+      - lblCaminhoNovo:
+          Control: Label@2.5.1
+          Properties:
+            BorderColor: =RGBA(0, 18, 107, 1)
+            Color: =RGBA(95, 110, 132, 1)
+            Font: =Font.'Segoe UI'
+            Height: =28
+            PaddingBottom: =0
+            PaddingLeft: =0
+            PaddingRight: =0
+            PaddingTop: =0
+            Size: =11
+            Text: ="Início  /  Nova nota"
+            Width: =800
+            X: =76
+            Y: =108
+      - lblObrigatoriosNovo:
+          Control: Label@2.5.1
+          Properties:
+            Align: =Align.Right
+            BorderColor: =RGBA(0, 18, 107, 1)
+            Color: =RGBA(95, 110, 132, 1)
+            Font: =Font.'Segoe UI'
+            Height: =26
+            PaddingBottom: =0
+            PaddingLeft: =0
+            PaddingRight: =0
+            PaddingTop: =0
+            Size: =10
+            Text: ="* Campos obrigatórios"
+            Width: =290
+            X: =1050
+            Y: =108
+      - btn_tela_cadastro_3:
+          Control: Classic/Button@2.2.0
+          Properties:
+            BorderColor: =RGBA(56, 96, 178, 1)
+            BorderThickness: =1
+            Color: =RGBA(255, 255, 255, 1)
+            DisabledBorderColor: =RGBA(166, 166, 166, 1)
+            DisabledColor: =RGBA(95, 110, 132, 1)
+            DisabledFill: =RGBA(212, 221, 232, 1)
+            Fill: =RGBA(56, 96, 178, 1)
+            FocusedBorderThickness: =2
+            Font: =Font.'Segoe UI'
+            Height: =36
+            HoverBorderColor: =ColorFade(Self.BorderColor, 20%)
+            HoverColor: =RGBA(255, 255, 255, 1)
+            HoverFill: =ColorFade(Self.Fill, -12%)
+            OnSelect: |-
+              =If(
+                  !varSalvando && !varExcluindo,
+                  Navigate(scrCadastro, ScreenTransition.None)
+              )
+            PressedBorderColor: =Self.Fill
+            PressedColor: =RGBA(255, 255, 255, 1)
+            PressedFill: =RGBA(0, 0, 65, 1)
+            RadiusBottomLeft: =6
+            RadiusBottomRight: =6
+            RadiusTopLeft: =6
+            RadiusTopRight: =6
+            Size: =12
+            Text: ="Nova nota"
+            Tooltip: ="Abrir um novo lançamento"
+            Width: =176
+            X: =942
+            Y: =40
+      - btn_tela_conculta_3:
+          Control: Classic/Button@2.2.0
+          Properties:
+            BorderColor: =RGBA(212, 221, 232, 1)
+            BorderThickness: =1
+            Color: =RGBA(56, 96, 178, 1)
+            DisabledBorderColor: =RGBA(166, 166, 166, 1)
+            DisabledColor: =RGBA(95, 110, 132, 1)
+            DisabledFill: =RGBA(212, 221, 232, 1)
+            Fill: =RGBA(255, 255, 255, 1)
+            FocusedBorderThickness: =2
+            Font: =Font.'Segoe UI'
+            Height: =36
+            HoverBorderColor: =ColorFade(Self.BorderColor, 20%)
+            HoverColor: =RGBA(0, 0, 65, 1)
+            HoverFill: =RGBA(236, 242, 251, 1)
+            OnSelect: |-
+              =If(
+                  !varSalvando && !varExcluindo,
+                  Navigate(scrConsulta, ScreenTransition.None)
+              )
+            PressedBorderColor: =Self.Fill
+            PressedColor: =RGBA(0, 0, 65, 1)
+            PressedFill: =RGBA(236, 242, 251, 1)
+            RadiusBottomLeft: =6
+            RadiusBottomRight: =6
+            RadiusTopLeft: =6
+            RadiusTopRight: =6
+            Size: =12
+            Text: ="Consultar notas"
+            Tooltip: ="Consultar, acompanhar e localizar notas"
+            Width: =176
+            X: =1135
+            Y: =40

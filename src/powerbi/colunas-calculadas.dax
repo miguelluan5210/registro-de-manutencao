@@ -1,0 +1,38 @@
+// DateTableTemplate_a1d67428-708e-486a-9717-debf6ad0f8fd[Ano]
+YEAR([Date])
+
+// DateTableTemplate_a1d67428-708e-486a-9717-debf6ad0f8fd[MonthNo]
+MONTH([Date])
+
+// DateTableTemplate_a1d67428-708e-486a-9717-debf6ad0f8fd[Mês]
+FORMAT([Date], "MMMM")
+
+// DateTableTemplate_a1d67428-708e-486a-9717-debf6ad0f8fd[QuarterNo]
+INT(([MonthNo] + 2) / 3)
+
+// DateTableTemplate_a1d67428-708e-486a-9717-debf6ad0f8fd[Trimestre]
+"Qtr " & [QuarterNo]
+
+// DateTableTemplate_a1d67428-708e-486a-9717-debf6ad0f8fd[Dia]
+DAY([Date])
+
+// LocalDateTable_33d29be8-a7ea-4c41-bfc5-42dbf2aad436[Ano]
+YEAR([Date])
+
+// LocalDateTable_33d29be8-a7ea-4c41-bfc5-42dbf2aad436[MonthNo]
+MONTH([Date])
+
+// LocalDateTable_33d29be8-a7ea-4c41-bfc5-42dbf2aad436[Mês]
+FORMAT([Date], "MMMM")
+
+// LocalDateTable_33d29be8-a7ea-4c41-bfc5-42dbf2aad436[QuarterNo]
+INT(([MonthNo] + 2) / 3)
+
+// LocalDateTable_33d29be8-a7ea-4c41-bfc5-42dbf2aad436[Trimestre]
+"Qtr " & [QuarterNo]
+
+// LocalDateTable_33d29be8-a7ea-4c41-bfc5-42dbf2aad436[Dia]
+DAY([Date])
+
+// lstNotas[MesAno]
+FORMAT(lstNotas[Data_Correta], "MM/yyyy")

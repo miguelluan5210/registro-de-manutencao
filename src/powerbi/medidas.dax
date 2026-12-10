@@ -1,0 +1,80 @@
+// ===== Tabela: lstNotas =====
+
+Total_Notas =
+COUNTROWS(lstNotas)
+
+Qtd_Status =
+COUNT(lstNotas[Status])
+
+Notas_Fechadas =
+CALCULATE(
+    COUNTROWS(lstNotas),
+    lstNotas[Status] = "Concluído"
+)
+
+Notas_Abertas =
+CALCULATE(
+    COUNTROWS(lstNotas),
+    lstNotas[Status] = "Aguardando Programação"
+)
+
+Percentual_Fechamento =
+DIVIDE(
+    [Notas_Fechadas],
+    [Total_Notas],
+    0
+)
+
+Medida =
+nan
+
+Cor_Barra_Grupo =
+VAR RankAtual =
+    RANKX(
+        ALLSELECTED(lstNotas[Grupo]),
+        [Total_Notas],
+        ,
+        DESC
+    )
+RETURN
+    IF(
+        RankAtual <= 2,
+        "#5B6CFA",
+        "#B8C6FF"
+    )
+
+Cor_Barra_Forno =
+VAR RankAtual =
+    RANKX(
+        ALLSELECTED(lstNotas[Forno]),
+        [Total_Notas],
+        ,
+        DESC
+    )
+RETURN
+    IF(
+        RankAtual <= 3,
+        "#5B6CFA",
+        "#DCE3FF"
+    )
+
+Qtd Notas =
+COUNTROWS(lstNotas)
+
+Data Atual =
+FORMAT(
+    TODAY(),
+    "dd/MM/yyyy"
+)
+
+Quantidade por Prioridade =
+COUNTROWS('lstNotas')
+
+Cor Prioridade =
+SWITCH(
+    SELECTEDVALUE('lstNotas'[Prioridade]),
+    "Alta", "#F4B6B6",
+    "Média", "#BFD7F2",
+    "Baixa", "#7EAFE3",
+    "#E5E7EB"
+)

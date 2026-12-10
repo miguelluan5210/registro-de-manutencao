@@ -1,0 +1,61 @@
+Nota,Cartao,Forno,Grupo,Data,Turno,TipoCartao,Prioridade,MatriculaOperador,NomeOperador,TipoManutencao,Natureza,Status,SemanaProgramada,Descricao
+45854175,28158,160,B1,2025-02-17,Turno 3,Vermelho,Baixa,90000514,Diego Rocha,Mecânica,Programada,Concluído,36,Fio desgastado
+32738389,69247,106,A1,2025-07-05,Turno 2,Vermelho,Baixa,90000243,Ana Souza,Mecânica,Corretiva,Concluído,33,Sensor sem leitura
+61494623,23326,176,B2,2025-03-16,Turno 1,Vermelho,Alta,90000812,Diego Rocha,Mecânica,Programada,Aguardando programação,,Botão do painel solto
+15797497,36146,151,B1,2025-07-01,Turno 1,Azul,Baixa,90000917,Diego Rocha,Elétrica,Corretiva,Aguardando programação,,Vazamento de ar na mangueira
+25038595,88229,131,A2,2025-01-01,Turno 1,Vermelho,Baixa,90000338,Ana Souza,Mecânica,Corretiva,Programado,35,Vazamento de ar na mangueira
+76671535,80462,165,B2,2025-02-20,Turno 2,Vermelho,Baixa,90000196,Ana Souza,Mecânica,Corretiva,Aguardando programação,,Fio desgastado
+84498988,99551,106,A1,2025-06-05,Turno 1,Azul,Alta,90000589,Ana Souza,Mecânica,Programada,Aguardando programação,,Botão do painel solto
+15775488,57965,121,A2,2025-06-22,Turno 3,Vermelho,Baixa,90000112,Elisa Prado,Elétrica,Programada,Concluído,14,Cilindro sem fixação
+87099484,12407,126,A2,2025-04-08,Turno 3,Azul,Baixa,90000443,Ana Souza,Mecânica,Corretiva,Concluído,29,Proteção do painel amassada
+51225448,92511,142,B1,2025-03-14,Turno 1,Vermelho,Baixa,90000390,Elisa Prado,Elétrica,Programada,Concluído,23,Buraco no piso
+18895969,65706,132,A2,2025-06-15,Turno 1,Vermelho,Baixa,90000522,Carla Mendes,Elétrica,Corretiva,Concluído,43,Proteção do painel amassada
+44750588,13850,122,A2,2025-01-13,Turno 1,Azul,Baixa,90000123,Elisa Prado,Mecânica,Corretiva,Concluído,4,Vazamento de ar na mangueira
+62194408,48566,158,B1,2025-06-06,Turno 1,Azul,Baixa,90000144,Diego Rocha,Elétrica,Corretiva,Aguardando programação,,Vazamento de ar na mangueira
+25828431,18597,172,B2,2025-04-18,Turno 2,Vermelho,Alta,90000575,Diego Rocha,Mecânica,Programada,Aguardando programação,,Sensor sem leitura
+76362051,55727,177,B2,2025-01-26,Turno 1,Azul,Alta,90000131,Bruno Lima,Mecânica,Corretiva,Concluído,50,Sensor sem leitura
+37231984,33049,129,A2,2025-05-02,Turno 2,Azul,Baixa,90000177,Elisa Prado,Elétrica,Programada,Concluído,35,Vazamento de ar na mangueira
+88553030,67114,104,A1,2025-05-20,Turno 2,Vermelho,Alta,90000587,Elisa Prado,Elétrica,Corretiva,Concluído,47,Botão do painel solto
+75990405,69445,118,A1,2025-01-16,Turno 2,Vermelho,Alta,90000617,Ana Souza,Elétrica,Corretiva,Aguardando programação,,Cilindro sem fixação
+86930122,91918,130,A2,2025-05-07,Turno 1,Vermelho,Alta,90000611,Ana Souza,Mecânica,Programada,Programado,27,Fio desgastado
+14578292,89706,109,A1,2025-07-12,Turno 1,Vermelho,Baixa,90000030,Carla Mendes,Elétrica,Programada,Aguardando programação,,Vazamento de ar na mangueira
+53147864,11123,110,A1,2025-04-29,Turno 2,Vermelho,Baixa,90000489,Bruno Lima,Mecânica,Programada,Programado,43,Botão do painel solto
+35791648,38987,158,B1,2025-01-28,Turno 1,Vermelho,Baixa,90000076,Ana Souza,Elétrica,Corretiva,Concluído,48,Vazamento de ar na mangueira
+36934779,58429,160,B1,2025-06-12,Turno 1,Vermelho,Baixa,90000262,Elisa Prado,Mecânica,Corretiva,Concluído,29,Proteção do painel amassada
+23858486,78084,179,B2,2025-04-17,Turno 1,Azul,Baixa,90000872,Carla Mendes,Mecânica,Corretiva,Aguardando programação,,Buraco no piso
+15219936,34469,136,A2,2025-04-01,Turno 2,Vermelho,Baixa,90000990,Ana Souza,Mecânica,Programada,Aguardando programação,,Cilindro sem fixação
+53184390,74448,132,A2,2025-05-25,Turno 2,Azul,Baixa,90000213,Ana Souza,Elétrica,Programada,Programado,30,Cilindro sem fixação
+71191161,67662,179,B2,2025-04-09,Turno 1,Azul,Baixa,90000060,Carla Mendes,Mecânica,Corretiva,Concluído,21,Fio desgastado
+58936382,96345,104,A1,2025-02-05,Turno 3,Vermelho,Baixa,90000998,Diego Rocha,Elétrica,Corretiva,Aguardando programação,,Buraco no piso
+20182263,12506,170,B2,2025-06-21,Turno 3,Azul,Baixa,90000232,Carla Mendes,Mecânica,Programada,Concluído,46,Vazamento de ar na mangueira
+37530362,19361,137,A2,2025-02-27,Turno 1,Azul,Baixa,90000093,Bruno Lima,Elétrica,Corretiva,Concluído,45,Vazamento de ar na mangueira
+64193323,95089,166,B2,2025-04-12,Turno 2,Vermelho,Alta,90000706,Carla Mendes,Elétrica,Programada,Concluído,13,Proteção do painel amassada
+92208806,33349,150,B1,2025-05-27,Turno 1,Vermelho,Baixa,90000700,Ana Souza,Elétrica,Programada,Concluído,34,Sensor sem leitura
+22581494,45757,155,B1,2025-03-14,Turno 1,Azul,Baixa,90000696,Bruno Lima,Mecânica,Programada,Concluído,10,Buraco no piso
+16824027,81488,145,B1,2025-03-13,Turno 2,Vermelho,Alta,90000190,Elisa Prado,Mecânica,Programada,Concluído,9,Proteção do painel amassada
+28033671,65414,127,A2,2025-02-25,Turno 3,Vermelho,Alta,90000582,Diego Rocha,Mecânica,Corretiva,Concluído,50,Buraco no piso
+18174371,58809,146,B1,2025-04-13,Turno 2,Azul,Alta,90000744,Bruno Lima,Mecânica,Corretiva,Programado,38,Vazamento de ar na mangueira
+43167365,71547,146,B1,2025-05-15,Turno 1,Vermelho,Alta,90000552,Carla Mendes,Mecânica,Corretiva,Aguardando programação,,Vazamento de ar na mangueira
+88731907,86161,108,A1,2025-02-21,Turno 3,Azul,Baixa,90000724,Bruno Lima,Elétrica,Programada,Concluído,26,Vazamento de ar na mangueira
+42934188,69510,110,A1,2025-04-29,Turno 3,Vermelho,Baixa,90000177,Bruno Lima,Mecânica,Programada,Programado,49,Sensor sem leitura
+60901739,14333,165,B2,2025-04-12,Turno 1,Azul,Baixa,90000493,Bruno Lima,Mecânica,Programada,Aguardando programação,,Fio desgastado
+92230311,55463,134,A2,2025-05-18,Turno 1,Vermelho,Alta,90000060,Elisa Prado,Elétrica,Programada,Aguardando programação,,Sensor sem leitura
+12025110,35955,114,A1,2025-04-29,Turno 3,Vermelho,Baixa,90000317,Carla Mendes,Mecânica,Corretiva,Aguardando programação,,Botão do painel solto
+59675617,93698,154,B1,2025-03-31,Turno 2,Vermelho,Alta,90000696,Ana Souza,Mecânica,Corretiva,Concluído,6,Vazamento de ar na mangueira
+68878397,56931,127,A2,2025-04-01,Turno 3,Vermelho,Baixa,90000722,Diego Rocha,Elétrica,Corretiva,Aguardando programação,,Vazamento de ar na mangueira
+78213052,85108,132,A2,2025-04-18,Turno 2,Vermelho,Alta,90000357,Elisa Prado,Elétrica,Corretiva,Concluído,11,Fio desgastado
+48997060,47703,141,B1,2025-04-22,Turno 3,Azul,Alta,90000778,Ana Souza,Mecânica,Programada,Aguardando programação,,Sensor sem leitura
+58977099,69251,129,A2,2025-04-06,Turno 1,Azul,Alta,90000976,Bruno Lima,Mecânica,Corretiva,Programado,52,Buraco no piso
+12566948,50503,142,B1,2025-04-22,Turno 1,Azul,Baixa,90000967,Bruno Lima,Elétrica,Corretiva,Programado,39,Vazamento de ar na mangueira
+11062024,77993,131,A2,2025-01-31,Turno 3,Vermelho,Baixa,90000451,Elisa Prado,Mecânica,Programada,Aguardando programação,,Fio desgastado
+35000526,19689,136,A2,2025-05-15,Turno 3,Azul,Baixa,90000880,Diego Rocha,Mecânica,Corretiva,Concluído,20,Cilindro sem fixação
+73713106,76297,137,A2,2025-06-14,Turno 2,Azul,Baixa,90000604,Elisa Prado,Elétrica,Corretiva,Concluído,6,Cilindro sem fixação
+74164635,31317,144,B1,2025-05-31,Turno 3,Vermelho,Alta,90000500,Diego Rocha,Elétrica,Corretiva,Aguardando programação,,Fio desgastado
+48235115,67404,166,B2,2025-06-29,Turno 3,Vermelho,Alta,90000715,Carla Mendes,Mecânica,Programada,Aguardando programação,,Vazamento de ar na mangueira
+69330180,77937,143,B1,2025-07-16,Turno 2,Azul,Baixa,90000165,Carla Mendes,Elétrica,Programada,Concluído,31,Vazamento de ar na mangueira
+48054071,22309,142,B1,2025-05-25,Turno 2,Azul,Baixa,90000623,Diego Rocha,Elétrica,Corretiva,Concluído,20,Cilindro sem fixação
+60523853,69251,130,A2,2025-05-11,Turno 1,Vermelho,Baixa,90000851,Ana Souza,Mecânica,Corretiva,Programado,6,Sensor sem leitura
+49017945,17008,137,A2,2025-04-25,Turno 3,Vermelho,Baixa,90000854,Ana Souza,Elétrica,Corretiva,Aguardando programação,,Vazamento de ar na mangueira
+59953071,44082,121,A2,2025-02-27,Turno 1,Vermelho,Baixa,90000576,Elisa Prado,Mecânica,Programada,Aguardando programação,,Buraco no piso
+64137701,21557,135,A2,2025-03-07,Turno 2,Vermelho,Alta,90000759,Bruno Lima,Mecânica,Programada,Programado,9,Cilindro sem fixação
+24176636,90704,164,B2,2025-04-10,Turno 2,Azul,Baixa,90000226,Carla Mendes,Mecânica,Programada,Aguardando programação,,Fio desgastado

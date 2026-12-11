@@ -4,6 +4,8 @@ Controle das notas de manutenção de uma área industrial. Substituí a planilh
 
 > Versão de portfólio. Nomes, endereços e fontes de dados foram trocados ou removidos, e os dados de exemplo são fictícios. Nas imagens, a marca da empresa, os números das notas, os nomes dos operadores e as descrições foram borrados.
 
+**In English:** Maintenance notes control for an industrial area. A Power Apps app embedded in the Power BI report replaced the old spreadsheet, with edit permissions, field validation and automatic fill of what the system already knows. Portfolio version: names, data sources and data were replaced or removed.
+
 ![Dashboard de notas](assets/screenshots/01-dashboard.png)
 
 
